@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.bubuaii.bubu",
+    "sha256_cert_fingerprints": [
+      "A2:98:9F:41:1C:B7:40:33:C7:34:86:25:A1:5D:DD:E0:AA:DB:6A:C7:C1:E1:BE:D1:BB:EC:FC:E2:40:04:29:20"
+    ]
+  }
+}]
